@@ -1,8 +1,8 @@
 {
-    "versionCode":  39,
-    "versionName":  "3.18",
-    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.18/MiniTvPlayer-3.18.apk",
-    "sha256":  "6058731d375548e02a4a9f8d93b789463440e7e8ac8a23121d84a4faac934a7c",
-    "sizeBytes":  5356940,
-    "notes":  "Ручная проверка обновления: кнопка «Проверить обновление» в настройках показывает то же окно, что и иконка на главном экране."
+    "versionCode":  40,
+    "versionName":  "3.19",
+    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.19/MiniTvPlayer-3.19.apk",
+    "sha256":  "5bb1cf864f68e10e931632e903d23af915f7fffe56d419aaecdbbf143bc79163",
+    "sizeBytes":  5357702,
+    "notes":  "После выдачи разрешения на установку окно обновления возвращается к кнопкам «Обновить» / «Позже», а не остаётся с текстом ошибки."
 }
