@@ -1,8 +1,8 @@
 {
-    "versionCode":  44,
-    "versionName":  "3.23",
-    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.23/MiniTvPlayer-3.23.apk",
-    "sha256":  "4be748a557b3f3c7010d6c36703dc20d9dea8e0bf0bb8bdae350410cda980c9a",
-    "sizeBytes":  5358426,
-    "notes":  "Подсветка строк под фокусом в списках каналов и программ, заметная рамка у карточки описания передачи."
+    "versionCode":  45,
+    "versionName":  "3.24",
+    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.24/MiniTvPlayer-3.24.apk",
+    "sha256":  "a231ea299f7a55b8b1f5fc7bb4ba326a09bd651d4a260b8ddc098ccdbf7f4923",
+    "sizeBytes":  5358415,
+    "notes":  "Экран описания передачи (по кнопке OK) оформлен той же акцентной рамкой, что и всплывающая карточка."
 }
