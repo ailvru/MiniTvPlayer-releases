@@ -1,8 +1,8 @@
 {
-    "versionCode":  40,
-    "versionName":  "3.19",
-    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.19/MiniTvPlayer-3.19.apk",
-    "sha256":  "5bb1cf864f68e10e931632e903d23af915f7fffe56d419aaecdbbf143bc79163",
-    "sizeBytes":  5357702,
-    "notes":  "После выдачи разрешения на установку окно обновления возвращается к кнопкам «Обновить» / «Позже», а не остаётся с текстом ошибки."
+    "versionCode":  41,
+    "versionName":  "3.20",
+    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.20/MiniTvPlayer-3.20.apk",
+    "sha256":  "db04899b1555ae7577c619a9ba2693efea8a3669d09629494ab03cab3630b6a6",
+    "sizeBytes":  5357712,
+    "notes":  "Тестовый выпуск для проверки обновления: нужен, чтобы с установленной 3.19 было на что обновляться."
 }
