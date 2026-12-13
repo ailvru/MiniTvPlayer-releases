@@ -1,8 +1,8 @@
 {
-    "versionCode":  38,
-    "versionName":  "3.17",
-    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.17/MiniTvPlayer-3.17.apk",
-    "sha256":  "0578087ef6d25a93745f4078e16b5d7c083f601930c8f06cd80bf54eef37eaf2",
-    "sizeBytes":  5355131,
-    "notes":  "Интервал проверки обновлений в настройках: при запуске, раз в день, раз в неделю, раз в месяц, никогда. Внизу настроек показывается установленная версия. В окне обновления — размер файла и кнопка «Повторить» при ошибке."
+    "versionCode":  39,
+    "versionName":  "3.18",
+    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.18/MiniTvPlayer-3.18.apk",
+    "sha256":  "6058731d375548e02a4a9f8d93b789463440e7e8ac8a23121d84a4faac934a7c",
+    "sizeBytes":  5356940,
+    "notes":  "Ручная проверка обновления: кнопка «Проверить обновление» в настройках показывает то же окно, что и иконка на главном экране."
 }
