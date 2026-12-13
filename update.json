@@ -1,8 +1,8 @@
 {
-    "versionCode":  45,
-    "versionName":  "3.24",
-    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.24/MiniTvPlayer-3.24.apk",
-    "sha256":  "a231ea299f7a55b8b1f5fc7bb4ba326a09bd651d4a260b8ddc098ccdbf7f4923",
-    "sizeBytes":  5358415,
-    "notes":  "Экран описания передачи (по кнопке OK) оформлен той же акцентной рамкой, что и всплывающая карточка."
+    "versionCode":  46,
+    "versionName":  "3.25",
+    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.25/MiniTvPlayer-3.25.apk",
+    "sha256":  "7f1b938cace8ba7acc9eb24d0ae0647cfb6f5738cc584240d6ff8043e733d49a",
+    "sizeBytes":  5366804,
+    "notes":  "Архив: удержание перемотки проходит через стыки передач, одна запись в истории на сеанс, логотипы и время остановки с полосой прогресса, очистка истории по вправо, подсказки по недоступным передачам, вопрос «с начала или в прямой эфир» для текущей передачи."
 }
