@@ -1,8 +1,8 @@
 {
-    "versionCode":  42,
-    "versionName":  "3.21",
-    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.21/MiniTvPlayer-3.21.apk",
-    "sha256":  "fc3d21cc1167002ed3fa55ab2448607111eecfd85291c6a43b542071c2c20a8f",
-    "sizeBytes":  5357708,
-    "notes":  "В окне с кнопками «Разрешить» / «Повторить» фокус сразу на действии, а не на «Закрыть»."
+    "versionCode":  43,
+    "versionName":  "3.22",
+    "apkUrl":  "https://github.com/ilvals/MiniTvPlayer-releases/releases/download/v3.22/MiniTvPlayer-3.22.apk",
+    "sha256":  "7fff4f68a5b8f1d0eccbffe359e9ba1b72093ed6a9436940f3911d573db97067",
+    "sizeBytes":  5357709,
+    "notes":  "Тестовый выпуск: проверка окна обновления с фокусом на «Разрешить»."
 }
