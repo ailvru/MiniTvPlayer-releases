@@ -1,8 +1,8 @@
 {
-    "versionCode":  50,
-    "versionName":  "3.29",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.29/MiniTvPlayer-3.29.apk",
-    "sha256":  "33525f5bd8b3bf6643ac55ca20db1551fc70d82321b71bba82074378fff681eb",
-    "sizeBytes":  5378501,
-    "notes":  "Надёжное закрытие окна полного описания одним OK/Back после долгого OK в панелях; оверлей внутри Activity вместо Dialog."
+    "versionCode":  51,
+    "versionName":  "3.30",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.30/MiniTvPlayer-3.30.apk",
+    "sha256":  "2d6add002683dc8c78d4dc0d1bfb7d70b106bb99fb4f29d4b27fd1fb222411db",
+    "sizeBytes":  5378821,
+    "notes":  "Исправление повторного открытия полного описания долгим OK после закрытия; надёжное закрытие одним OK/Back сохранено."
 }
