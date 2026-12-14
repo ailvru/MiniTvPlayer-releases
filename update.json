@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "3.27",
-  "apkUrl": "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.27/MiniTvPlayer-3.27.apk",
-  "sha256": "15e6f6f564132d13cd4284d392b4cbca74ad4c39613c2ca8b0bb8c3f82f0f645",
-  "sizeBytes": 5366801,
-  "notes": "Тестовая версия: проверка автообновления с нового канала ailvru. Функциональных изменений нет."
+    "versionCode":  49,
+    "versionName":  "3.28",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.28/MiniTvPlayer-3.28.apk",
+    "sha256":  "df3ed66a91d75875f39bff69d942bdd18d5fbb5e5656da24d0df2f55792f749c",
+    "sizeBytes":  5378608,
+    "notes":  "Описания передач до 3000 символов с прокруткой, долгое OK открывает полное описание поверх панели, логотипы каналов в карточках, EPG сопоставляется по имени с учётом дублей каналов, объявление перехода к следующей передаче архива."
 }
