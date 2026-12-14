@@ -1,8 +1,8 @@
 {
-    "versionCode":  49,
-    "versionName":  "3.28",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.28/MiniTvPlayer-3.28.apk",
-    "sha256":  "df3ed66a91d75875f39bff69d942bdd18d5fbb5e5656da24d0df2f55792f749c",
-    "sizeBytes":  5378608,
-    "notes":  "Описания передач до 3000 символов с прокруткой, долгое OK открывает полное описание поверх панели, логотипы каналов в карточках, EPG сопоставляется по имени с учётом дублей каналов, объявление перехода к следующей передаче архива."
+    "versionCode":  50,
+    "versionName":  "3.29",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.29/MiniTvPlayer-3.29.apk",
+    "sha256":  "33525f5bd8b3bf6643ac55ca20db1551fc70d82321b71bba82074378fff681eb",
+    "sizeBytes":  5378501,
+    "notes":  "Надёжное закрытие окна полного описания одним OK/Back после долгого OK в панелях; оверлей внутри Activity вместо Dialog."
 }
