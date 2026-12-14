@@ -1,8 +1,8 @@
 {
-    "versionCode":  46,
-    "versionName":  "3.25",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.25/MiniTvPlayer-3.25.apk",
-    "sha256":  "7f1b938cace8ba7acc9eb24d0ae0647cfb6f5738cc584240d6ff8043e733d49a",
-    "sizeBytes":  5366804,
-    "notes":  "Архив: удержание перемотки проходит через стыки передач, одна запись в истории на сеанс, логотипы и время остановки с полосой прогресса, очистка истории по вправо, подсказки по недоступным передачам, вопрос «с начала или в прямой эфир» для текущей передачи."
+    "versionCode":  47,
+    "versionName":  "3.26",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.26/MiniTvPlayer-3.26.apk",
+    "sha256":  "45072a9f22a7cbdb9e0eb4bb3a30c1f324607917459b443559943d1f8000ac56",
+    "sizeBytes":  5366797,
+    "notes":  "Переезд обновлений на аккаунт ailvru: манифест и релизы теперь в ailvru/MiniTvPlayer-releases. Функциональных изменений нет."
 }
