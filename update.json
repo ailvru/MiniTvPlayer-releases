@@ -1,8 +1,8 @@
 {
-    "versionCode":  54,
-    "versionName":  "3.33",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.33/MiniTvPlayer-3.33.apk",
-    "sha256":  "2153e1b8509bd4aa7ace4dc97933983f1503e72da95ce105c6c968c07582f11b",
-    "sizeBytes":  5382680,
-    "notes":  "окно EPG от текущего момента (назад по архиву, вперёд 24ч), лимит 1000 на канал с приоритетом текущих передач"
+    "versionCode":  55,
+    "versionName":  "3.34",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.34/MiniTvPlayer-3.34.apk",
+    "sha256":  "2003e183922d7d9791108ed046601bfaf975b3225a5fa8bc9994ed93c87d89e9",
+    "sizeBytes":  5384094,
+    "notes":  "архив: дозагрузка хвоста текущей передачи без выхода в эфир; повторы при 403/404"
 }
