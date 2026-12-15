@@ -1,8 +1,8 @@
 {
-    "versionCode":  51,
-    "versionName":  "3.30",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.30/MiniTvPlayer-3.30.apk",
-    "sha256":  "2d6add002683dc8c78d4dc0d1bfb7d70b106bb99fb4f29d4b27fd1fb222411db",
-    "sizeBytes":  5378821,
-    "notes":  "Исправление повторного открытия полного описания долгим OK после закрытия; надёжное закрытие одним OK/Back сохранено."
+    "versionCode":  52,
+    "versionName":  "3.31",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.31/MiniTvPlayer-3.31.apk",
+    "sha256":  "f1b5b624f1d8bd518f942497aefcf17f8215a62bd4e136bd79d54c12ad8b0d0d",
+    "sizeBytes":  5380957,
+    "notes":  "исправление обработки epg"
 }
