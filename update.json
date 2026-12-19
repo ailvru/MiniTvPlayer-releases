@@ -1,8 +1,8 @@
 {
-    "versionCode":  55,
-    "versionName":  "3.34",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.34/MiniTvPlayer-3.34.apk",
-    "sha256":  "2003e183922d7d9791108ed046601bfaf975b3225a5fa8bc9994ed93c87d89e9",
-    "sizeBytes":  5384094,
-    "notes":  "архив: дозагрузка хвоста текущей передачи без выхода в эфир; повторы при 403/404"
+    "versionCode":  56,
+    "versionName":  "3.35",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.35/MiniTvPlayer-3.35.apk",
+    "sha256":  "f30d220864156a91a99a9a3b52d70a6afed234ebc11a9a5efd81f50866e98493",
+    "sizeBytes":  5385726,
+    "notes":  "3.35: повторный запуск загрузки EPG при возврате в приложение"
 }
