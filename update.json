@@ -1,8 +1,8 @@
 {
-    "versionCode":  57,
-    "versionName":  "3.36",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.36/MiniTvPlayer-3.36.apk",
-    "sha256":  "85a30c5ae273e178c1ba3a97e8f7d51bbc95460ea4ac085f5654a3034de037e2",
-    "sizeBytes":  5386047,
-    "notes":  "3.36: свежесть кэша EPG с учётом URL - повтор загрузки при возврате в приложение"
+    "versionCode":  58,
+    "versionName":  "3.37",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.37/MiniTvPlayer-3.37.apk",
+    "sha256":  "cf5a18333bd1dbdcf8fb3b91a6267c106f1b0b18b09ac6f1a9400783f184f157",
+    "sizeBytes":  5388412,
+    "notes":  "3.37: исправления по итогам полного разбора - мёртвый канал, падение панели программ из истории, cutAtWord, окно обновления, гонки EpgService"
 }
