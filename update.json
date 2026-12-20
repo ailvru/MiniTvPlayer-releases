@@ -1,8 +1,8 @@
 {
-    "versionCode":  63,
-    "versionName":  "3.42",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.42/MiniTvPlayer-3.42.apk",
-    "sha256":  "6c868c5773491bb0cbbcb5033c06e11cc50cf21e81193ad1121fd794b04dd257",
-    "sizeBytes":  5404311,
-    "notes":  "3.42: скрытый выбор канала обновлений (стабильный/dev), версия приложения в левой колонке"
+    "versionCode":  64,
+    "versionName":  "3.43",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.43/MiniTvPlayer-3.43.apk",
+    "sha256":  "122a6f30b03fc3eeb5cd9eecd234e99b4eb725e6d210c457bed5767fdeab53ae",
+    "sizeBytes":  5404484,
+    "notes":  "3.43: плавное раскрытие скрытой группы канала обновлений, фокус на кнопке канала, прокрутка настроек до низа"
 }
