@@ -1,8 +1,8 @@
 {
-    "versionCode":  62,
-    "versionName":  "3.41",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.41/MiniTvPlayer-3.41.apk",
-    "sha256":  "1f9e8f2e22c9558295b6fcb4e17804e11bcc77d926ae4449f5d83272fc1d94d9",
-    "sizeBytes":  5390644,
-    "notes":  "3.41: список каналов показывается сразу при запуске (кэш EPG больше не читается дважды)"
+    "versionCode":  63,
+    "versionName":  "3.42",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.42/MiniTvPlayer-3.42.apk",
+    "sha256":  "6c868c5773491bb0cbbcb5033c06e11cc50cf21e81193ad1121fd794b04dd257",
+    "sizeBytes":  5404311,
+    "notes":  "3.42: скрытый выбор канала обновлений (стабильный/dev), версия приложения в левой колонке"
 }
