@@ -1,8 +1,8 @@
 {
-    "versionCode":  59,
-    "versionName":  "3.38",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.38/MiniTvPlayer-3.38.apk",
-    "sha256":  "b56a31e4a1fee5809f1d2e14a0fd91272cafb081c5342872d198c9d0cfd6a926",
-    "sizeBytes":  5389209,
-    "notes":  "3.38: P3-полировка - M3U/Net/кэш EPG, окно обновления, плеер, история"
+    "versionCode":  60,
+    "versionName":  "3.39",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v3.39/MiniTvPlayer-3.39.apk",
+    "sha256":  "41dad707d86a226862495ca945901cac0b15705db7219fbb23c4739409509a8a",
+    "sizeBytes":  5390488,
+    "notes":  "3.39: правки по глубокому ревью 3.35–3.38 – надёжная загрузка и кэш EPG, окно обновления, разбор M3U, разрешение уведомлений"
 }
