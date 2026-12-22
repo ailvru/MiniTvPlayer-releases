@@ -1,8 +1,8 @@
 {
-    "versionCode":  68,
-    "versionName":  "4.1",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.1/MiniTvPlayer-4.1.apk",
-    "sha256":  "e6210ae3b075e58a54b88c2784be32b72c4aa4adddd3989bcd22ff4eb0926e53",
-    "sizeBytes":  5436341,
-    "notes":  "4.1: без предложения возобновить архив при открытии канала из списка (архив – во вкладке «История архива»)"
+    "versionCode":  4020099,
+    "versionName":  "4.2.0",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.0/MiniTvPlayer-4.2.0.apk",
+    "sha256":  "94c5f5806bfd4f9f3dcd08e1f22099b552088492a85d15de2483ef48d0cfa5b7",
+    "sizeBytes":  5438198,
+    "notes":  "4.2.0: компактная шапка 36 dp на всех экранах, сердечко избранного справа на строке названия, белое время передач, пульсирующее свечение при перемещении канала, исправление кнопки избранного в карточке"
 }
