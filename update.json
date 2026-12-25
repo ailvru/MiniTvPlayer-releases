@@ -1,8 +1,8 @@
 {
-    "versionCode":  4020299,
-    "versionName":  "4.2.2",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.2/MiniTvPlayer-4.2.2.apk",
-    "sha256":  "8a967e6839ce4821dfebb9fed92228ea41ccc6532dc873ee831f4b1e12404662",
-    "sizeBytes":  5441119,
-    "notes":  "4.2.2: индикаторы загрузки программы передач остаются до применения сетки – названия, время и шкалы появляются сразу, без промежуточного «Нет программы»"
+    "versionCode":  4020399,
+    "versionName":  "4.2.3",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.3/MiniTvPlayer-4.2.3.apk",
+    "sha256":  "5c2c00908e49b3a0cc0119fec3a961e6b77b6956b3fea4a1ac5ed8723e8a54bb",
+    "sizeBytes":  5450477,
+    "notes":  "4.2.3: программа передач загружается в 2–3 раза быстрее (потоковый разбор XMLTV, ~9–11 с вместо ~26 с); отладочный сброс кэша программы передач – 5 нажатий «влево» при фокусе на кнопке настроек (временно, для отладки)"
 }
