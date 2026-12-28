@@ -1,8 +1,8 @@
 {
-    "versionCode":  4020399,
-    "versionName":  "4.2.3",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.3/MiniTvPlayer-4.2.3.apk",
-    "sha256":  "5c2c00908e49b3a0cc0119fec3a961e6b77b6956b3fea4a1ac5ed8723e8a54bb",
-    "sizeBytes":  5450477,
-    "notes":  "4.2.3: программа передач загружается в 2–3 раза быстрее (потоковый разбор XMLTV, ~9–11 с вместо ~26 с); отладочный сброс кэша программы передач – 5 нажатий «влево» при фокусе на кнопке настроек (временно, для отладки)"
+    "versionCode":  4020499,
+    "versionName":  "4.2.4",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.4/MiniTvPlayer-4.2.4.apk",
+    "sha256":  "b7ea39620bf1c567547b80d0cc70a1d921d48e0c307316931253f3ab7bf984e5",
+    "sizeBytes":  5450564,
+    "notes":  "4.2.4: в архиве идущей передачи больше не мелькает кадр её начала при дозагрузке хвоста записи (повторялось каждые ~отставание от эфира секунд)"
 }
