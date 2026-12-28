@@ -1,8 +1,8 @@
 {
-    "versionCode":  4020699,
-    "versionName":  "4.2.6",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.6/MiniTvPlayer-4.2.6.apk",
-    "sha256":  "2f3cf527fe88459284376bfc7ceb55d6cb90fad0779f46d2f385a98bce04cb46",
-    "sizeBytes":  5451893,
-    "notes":  "4.2.6: архив больше не сдаётся с «запись недоступна» при кратковременных 403/429/сетевых ошибках провайдера – переоткрывается с той же позиции (403/сеть: повторы 1, 2, 4, 8 с; 404/410: 1, 2 с)"
+    "versionCode":  4020799,
+    "versionName":  "4.2.7",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.7/MiniTvPlayer-4.2.7.apk",
+    "sha256":  "2db92e15070941295744eea9d30f902afa6036e650d2a4f08ab0a453472724ef",
+    "sizeBytes":  5452366,
+    "notes":  "4.2.7: недоступный канал не закрывает левое меню каналов и правое меню передач – показывается компактная пометка в свободной полосе, автопереключение при открытом меню отменяется и ждёт ручного выбора; влево/вправо с экрана ошибки открывают меню"
 }
