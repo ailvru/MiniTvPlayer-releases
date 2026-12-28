@@ -1,8 +1,8 @@
 {
-    "versionCode":  4020599,
-    "versionName":  "4.2.5",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.5/MiniTvPlayer-4.2.5.apk",
-    "sha256":  "f9dbb1268bf731b0d33b34e6a03b6e75389f79360efc892c981e08aede332e95",
-    "sizeBytes":  5451598,
-    "notes":  "4.2.5: архив идущей передачи идёт через растущий EVENT-плейлист – без паузы и мелькания каждые ~отставание от эфира секунд; переходы на следующую передачу в архиве сохранены"
+    "versionCode":  4020699,
+    "versionName":  "4.2.6",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.6/MiniTvPlayer-4.2.6.apk",
+    "sha256":  "2f3cf527fe88459284376bfc7ceb55d6cb90fad0779f46d2f385a98bce04cb46",
+    "sizeBytes":  5451893,
+    "notes":  "4.2.6: архив больше не сдаётся с «запись недоступна» при кратковременных 403/429/сетевых ошибках провайдера – переоткрывается с той же позиции (403/сеть: повторы 1, 2, 4, 8 с; 404/410: 1, 2 с)"
 }
