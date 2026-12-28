@@ -1,8 +1,8 @@
 {
-    "versionCode":  4020499,
-    "versionName":  "4.2.4",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.4/MiniTvPlayer-4.2.4.apk",
-    "sha256":  "b7ea39620bf1c567547b80d0cc70a1d921d48e0c307316931253f3ab7bf984e5",
-    "sizeBytes":  5450564,
-    "notes":  "4.2.4: в архиве идущей передачи больше не мелькает кадр её начала при дозагрузке хвоста записи (повторялось каждые ~отставание от эфира секунд)"
+    "versionCode":  4020599,
+    "versionName":  "4.2.5",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.5/MiniTvPlayer-4.2.5.apk",
+    "sha256":  "f9dbb1268bf731b0d33b34e6a03b6e75389f79360efc892c981e08aede332e95",
+    "sizeBytes":  5451598,
+    "notes":  "4.2.5: архив идущей передачи идёт через растущий EVENT-плейлист – без паузы и мелькания каждые ~отставание от эфира секунд; переходы на следующую передачу в архиве сохранены"
 }
