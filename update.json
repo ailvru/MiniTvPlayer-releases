@@ -1,8 +1,8 @@
 {
-    "versionCode":  4020799,
-    "versionName":  "4.2.7",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.7/MiniTvPlayer-4.2.7.apk",
-    "sha256":  "2db92e15070941295744eea9d30f902afa6036e650d2a4f08ab0a453472724ef",
-    "sizeBytes":  5452366,
-    "notes":  "4.2.7: недоступный канал не закрывает левое меню каналов и правое меню передач – показывается компактная пометка в свободной полосе, автопереключение при открытом меню отменяется и ждёт ручного выбора; влево/вправо с экрана ошибки открывают меню"
+    "versionCode":  4020899,
+    "versionName":  "4.2.8",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.8/MiniTvPlayer-4.2.8.apk",
+    "sha256":  "544621d951fb73bc62a15b15ce0485b4c05042512ff334d74151dbb8df23409e",
+    "sizeBytes":  5452540,
+    "notes":  "4.2.8: на холодном старте, пока читается кэш программы передач, в строках каналов крутится колёсико вместо «Нет программы»; если EPG не настроена – как раньше"
 }
