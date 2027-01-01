@@ -1,8 +1,8 @@
 {
-    "versionCode":  4020999,
-    "versionName":  "4.2.9",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.9/MiniTvPlayer-4.2.9.apk",
-    "sha256":  "e13e87a2c6af28f94e36d9679c89c0a7c0b8a13059d0310438ad81da4aa625a5",
-    "sizeBytes":  5452711,
-    "notes":  "Исправлен старт: список каналов сразу открывается на последнем выбранном канале и больше не мелькает на первом. Устранена гонка автофокуса RecyclerView с восстановлением фокуса."
+    "versionCode":  4021099,
+    "versionName":  "4.2.10",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.10/MiniTvPlayer-4.2.10.apk",
+    "sha256":  "de6d7041aea9686c1d0a119954fb3caaf74e3b0ffab7395a2b2b2bdd69cef771",
+    "sizeBytes":  5453029,
+    "notes":  "Исправлено переключение вкладок: при возврате во «Все каналы» список сразу показывает запомненный выбранный канал, а не сбрасывается на первый; позиция запоминается отдельно для «Всех каналов» и «Избранного»."
 }
