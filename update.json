@@ -1,8 +1,8 @@
 {
-    "versionCode":  4020899,
-    "versionName":  "4.2.8",
-    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.8/MiniTvPlayer-4.2.8.apk",
-    "sha256":  "544621d951fb73bc62a15b15ce0485b4c05042512ff334d74151dbb8df23409e",
-    "sizeBytes":  5452540,
-    "notes":  "4.2.8: на холодном старте, пока читается кэш программы передач, в строках каналов крутится колёсико вместо «Нет программы»; если EPG не настроена – как раньше"
+    "versionCode":  4020999,
+    "versionName":  "4.2.9",
+    "apkUrl":  "https://github.com/ailvru/MiniTvPlayer-releases/releases/download/v4.2.9/MiniTvPlayer-4.2.9.apk",
+    "sha256":  "e13e87a2c6af28f94e36d9679c89c0a7c0b8a13059d0310438ad81da4aa625a5",
+    "sizeBytes":  5452711,
+    "notes":  "Исправлен старт: список каналов сразу открывается на последнем выбранном канале и больше не мелькает на первом. Устранена гонка автофокуса RecyclerView с восстановлением фокуса."
 }
